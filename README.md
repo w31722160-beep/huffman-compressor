@@ -1,5 +1,7 @@
 # huffman-compressor
 
+By William Lovequist
+
 Lossless file compression with Huffman coding.
 
 Python 3.8+, no dependencies.
